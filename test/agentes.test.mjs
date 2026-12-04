@@ -24,7 +24,7 @@ test('la frase de mejora se reconoce arriba y se cuenta en README y CONTRIBUTING
 });
 
 test('reglas que no se pueden perder', () => {
-  for (const t of ['Una pregunta cada vez.', 'Tú no lo programas: solo escribes sus cartas', 'cambia solo el bloque `JUEGO`',
+  for (const t of ['Una pregunta cada vez.', 'Si necesitas clonarlo, hazlo en una carpeta temporal nueva', 'Tú no lo programas: solo escribes sus cartas', 'cambia solo el bloque `JUEGO`',
     'no te inventes otro juego', 'no lo inventes', 'No generas, buscas ni pides imágenes', 'Si ya existe, no lo pises',
     'Nunca pidas ni guardes claves', 'Lo suyo no viaja.', 'ninguna carta valga para dos parejas'])
     assert.ok(a.includes(t), `falta «${t}»`);
