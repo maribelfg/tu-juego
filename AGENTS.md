@@ -18,6 +18,8 @@ en [`juego.html`](juego.html), en este repo. **Tú no lo programas: solo escribe
   inventes: cambia esa pareja por otra o pregúntale. Si el tema es su trabajo y no conoces sus términos, que te los
   diga.
 - **Nada privado en las cartas** si lo va a compartir: ni datos de clientes, ni nombres de personas sin su permiso.
+- **Este repo, solo para leerlo.** Lee las instrucciones y las plantillas en GitHub. Si necesitas clonarlo,
+  hazlo en una carpeta temporal nueva, nunca en su carpeta ni en la de su juego.
 - **Idioma y trato:** la variante del español de la persona y su trato.
 
 ## 2. Los pasos
